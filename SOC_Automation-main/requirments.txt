@@ -1,0 +1,4 @@
+if you what live ingestion
+pywin32 and also you need to be admin
+if you want to just test
+you need to create proper log files
