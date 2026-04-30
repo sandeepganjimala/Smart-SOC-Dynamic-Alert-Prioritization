@@ -148,5 +148,9 @@ Once detections are generated, they are sent to the `dp_alert_prioritization` fu
 - **Capacity**: The analyst shift time (e.g., 60 minutes).
 
 The Dynamic Programming algorithm builds a 2D array to find the exact combination of alerts that yields the highest total severity score without exceeding the 60-minute capacity.
-
+TEAM MEMEBERS 
+GANJIMALA SANDEEP - AP24110011430
+M SATHWIK         - AP24110011403
+A SUDHEER         - AP24110011567
+M KUSUMANTH       - AP24110011593
 
